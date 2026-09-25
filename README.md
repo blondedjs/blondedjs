@@ -1,6 +1,6 @@
 # 👨🏾‍💻 Victor Cardoso
 
-**Estudante de Análise e Desenvolvimento de Sistemas**
+**Estudante de Análise e Desenvolvimento de Sistemas pela UNINTER**
 
 Olá! Meu nome é **Victor Cardoso**, tenho **24 anos** e resido em Mossoró, Rio Grande do Norte. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas**.
 
