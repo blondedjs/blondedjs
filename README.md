@@ -1,12 +1,8 @@
-# 👨🏾‍💻 Victor Cardoso
+# Victor Cardoso
 
-**Estudante de Análise e Desenvolvimento de Sistemas pela UNINTER**
+**Estudante de Análise e Desenvolvimento de Sistemas (UNINTER) | Python e Inteligência Artificial**
 
-Meu nome é **Victor Cardoso**, tenho **24 anos** e resido em Mossoró, Rio Grande do Norte. Atualmente, estou cursando **Análise e Desenvolvimento de Sistemas**.
-
-Meu foco agora é **Python** e **Inteligência Artificial**. Já tenho uma base em HTML e CSS, construída com o freeCodeCamp e projetos próprios, e agora sigo o roadmap de Python para evoluir em programação e dados.
-
-Neste perfil compartilho meus projetos, estudos e minha evolução na área de tecnologia.
+Tenho 24 anos e moro em Mossoró (RN). Curso Análise e Desenvolvimento de Sistemas na UNINTER e hoje meu foco de estudo é Python e inteligência artificial. Antes disso, aprendi HTML e CSS pelo freeCodeCamp e fiz alguns projetos próprios. Tenho inglês fluente e experiência em rotinas administrativas e de operações.
 
 ---
 
@@ -62,45 +58,26 @@ Neste perfil compartilho meus projetos, estudos e minha evolução na área de t
 
 ---
 
-## Atualmente estudando
+## Estudando agora
 
-- Python (seguindo o roadmap de estudos)
-- Inteligência Artificial
-- Lógica de Programação
+- Python
+- Inteligência artificial
+- Lógica de programação
 - Git e GitHub
-
----
-
-## Roadmap de Python
-
-- [ ] Fundamentos: variáveis, tipos de dados e operadores
-- [ ] Estruturas de controle: condicionais e laços de repetição
-- [ ] Estruturas de dados: listas, tuplas, dicionários e conjuntos
-- [ ] Funções e módulos
-- [ ] Manipulação de arquivos
-- [ ] Programação Orientada a Objetos
-- [ ] Bibliotecas e ferramentas para dados e IA
-- [ ] Projetos práticos para o portfólio
 
 ---
 
 ## Projetos
 
-### App Meu Gatinho Fofinho
-
-Meu primeiro projeto, desenvolvido durante meus estudos de HTML e CSS.
-
-[Visualizar projeto](https://blondedjs.github.io/html-freeCodeCamp/)
-
-### Próximos projetos
-
-Em breve, projetos em Python aqui neste perfil.
+**App Meu Gatinho Fofinho**
+Meu primeiro projeto, feito com HTML e CSS durante os estudos no freeCodeCamp.
+[Ver projeto](https://blondedjs.github.io/html-freeCodeCamp/)
 
 ---
 
 ## Objetivo
 
-Busco evoluir continuamente como desenvolvedor, construir projetos cada vez mais completos com Python e IA, e conquistar minha primeira oportunidade profissional na área de tecnologia.
+Busco minha primeira oportunidade na área de tecnologia, onde eu possa aplicar o que estou aprendendo e continuar evoluindo.
 
 ---
 
