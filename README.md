@@ -2,7 +2,7 @@
 
 **Estudante de Análise e Desenvolvimento de Sistemas (UNINTER) | Python e Inteligência Artificial**
 
-Tenho 24 anos e moro em Mossoró (RN). Estou construindo minha carreira em tecnologia e já aplico na prática o que aprendo: uso HTML, CSS, Git e GitHub nos meus projetos, estudo Python e uso ferramentas de IA nos estudos e no dia a dia. Tenho inglês fluente e experiência em rotinas administrativas e de operações.
+Tenho 24 anos e moro em Mossoró. Estou construindo minha carreira em tecnologia e já aplico na prática o que aprendo: uso HTML, CSS, Git e GitHub nos meus projetos, estudo Python e uso ferramentas de IA nos estudos e no dia a dia. Tenho inglês fluente e experiência em rotinas administrativas e de operações.
 
 ---
 
